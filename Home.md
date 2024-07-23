@@ -51,8 +51,7 @@ static_secret_writes  511    17.044834  17.004662   104.996258ms  168.136942ms  
 ```
 
 
-Additional latency: 25ms
-sudo tc qdisc add dev wlo1 root netem delay 25ms
+Additional latency: 25ms `sudo tc qdisc add dev wlo1 root netem delay 25ms`
 ```
 /usr/local/bin/vault-benchmark run -config=benchmark.hcl
 2024-07-23T19:58:14.421+1000 [INFO]  vault-benchmark: setting up targets
@@ -68,8 +67,7 @@ static_secret_writes  357    11.906169  11.858999   117.802785ms  196.605008ms  
 
 
 
-Additional latency: 50ms
-sudo tc qdisc add dev wlo1 root netem delay 50ms
+Additional latency: 50ms `sudo tc qdisc add dev wlo1 root netem delay 50ms`
 ```
 /usr/local/bin/vault-benchmark run -config=benchmark.hcl
 2024-07-23T20:02:17.643+1000 [INFO]  vault-benchmark: setting up targets
@@ -84,8 +82,7 @@ static_secret_writes  289    9.726292   9.646781    134.449627ms  191.322902ms  
 ```
 
 
-Additional latency: 75ms
-sudo tc qdisc add dev wlo1 root netem delay 75ms
+Additional latency: 75ms `sudo tc qdisc add dev wlo1 root netem delay 75ms`
 ```
 /usr/local/bin/vault-benchmark run -config=benchmark.hcl
 2024-07-23T20:09:00.088+1000 [INFO]  vault-benchmark: setting up targets
@@ -100,8 +97,7 @@ static_secret_writes  249    8.382448   8.347132    135.177347ms  167.204954ms  
 ```
 
 
-Additional latency: 100ms
-sudo tc qdisc add dev wlo1 root netem delay 100ms
+Additional latency: 100ms `sudo tc qdisc add dev wlo1 root netem delay 100ms`
 ```
 /usr/local/bin/vault-benchmark run -config=benchmark.hcl
 2024-07-23T20:15:50.632+1000 [INFO]  vault-benchmark: setting up targets
@@ -116,8 +112,7 @@ static_secret_writes  220    7.345359   7.309658    157.70166ms   195.575192ms  
 ```
 
 
-Additional latency: 125ms
-sudo tc qdisc add dev wlo1 root netem delay 125ms
+Additional latency: 125ms `sudo tc qdisc add dev wlo1 root netem delay 125ms`
 ```
 /usr/local/bin/vault-benchmark run -config=benchmark.hcl
 2024-07-23T20:19:58.263+1000 [INFO]  vault-benchmark: setting up targets
@@ -132,8 +127,7 @@ static_secret_writes  177    5.999424   5.964391    190.188574ms  237.051722ms  
 ```
 
 
-Additional latency: 150ms
-sudo tc qdisc add dev wlo1 root netem delay 150ms
+Additional latency: 150ms `sudo tc qdisc add dev wlo1 root netem delay 150ms`
 ```
 /usr/local/bin/vault-benchmark run -config=benchmark.hcl
 2024-07-23T20:25:51.280+1000 [INFO]  vault-benchmark: setting up targets
@@ -148,8 +142,7 @@ static_secret_writes  172    5.893261   5.855284    205.810867ms  284.745951ms  
 ```
 
 
-Additional latency: 175ms
-sudo tc qdisc add dev wlo1 root netem delay 175ms
+Additional latency: 175ms `sudo tc qdisc add dev wlo1 root netem delay 175ms`
 ```
 /usr/local/bin/vault-benchmark run -config=benchmark.hcl
 2024-07-23T20:31:16.177+1000 [INFO]  vault-benchmark: setting up targets
@@ -164,8 +157,7 @@ static_secret_writes  152    5.065722   5.029743    229.381842ms  285.488399ms  
 ```
 
 
-Additional latency: 200ms
-sudo tc qdisc add dev wlo1 root netem delay 200ms
+Additional latency: 200ms `sudo tc qdisc add dev wlo1 root netem delay 200ms`
 ```
 /usr/local/bin/vault-benchmark run -config=benchmark.hcl
 2024-07-23T20:37:30.561+1000 [INFO]  vault-benchmark: setting up targets
@@ -180,8 +172,7 @@ static_secret_writes  106    3.580671   3.551114    259.938163ms  323.334284ms  
 ```
 
 
-Additional latency: 225ms
-sudo tc qdisc add dev wlo1 root netem delay 225ms
+Additional latency: 225ms `sudo tc qdisc add dev wlo1 root netem delay 225ms`
 ```
 /usr/local/bin/vault-benchmark run -config=benchmark.hcl
 2024-07-23T20:41:12.338+1000 [INFO]  vault-benchmark: setting up targets
@@ -196,8 +187,7 @@ static_secret_writes  112    3.859205   3.812254    275.663473ms  306.041261ms  
 ```
 
 
-Additional latency: 250ms
-sudo tc qdisc add dev wlo1 root netem delay 250ms
+Additional latency: 250ms `sudo tc qdisc add dev wlo1 root netem delay 250ms`
 ```
 /usr/local/bin/vault-benchmark run -config=benchmark.hcl
 2024-07-23T20:45:01.413+1000 [INFO]  vault-benchmark: setting up targets
@@ -312,6 +302,7 @@ plt.show()
 
 
 Throughput Impact Summary
+```csv
 Additional Latency (ms)	approle_logins Throughput (ops/sec)	static_secret_reads Throughput (ops/sec)	static_secret_writes Throughput (ops/sec)
 0	48.19	92.43	17.00
 25	37.44	72.52	11.86
@@ -324,5 +315,5 @@ Additional Latency (ms)	approle_logins Throughput (ops/sec)	static_secret_reads 
 200	12.84	25.59	3.55
 225	11.68	23.36	3.81
 250	10.18	21.54	4.03
-
+```
 
